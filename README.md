@@ -14,5 +14,27 @@ How headline patterns change over time
 
 URLs
 https://news.ycombinator.com
+https://www.theguardian.com/us
 
-https://www.bbc.com/news
+
+
+Part 1: Data Acquisition
+
+Collected news headline data using web scraping from:
+
+https://news.ycombinator.com
+https://www.theguardian.com/us
+
+The script collects:
+
+headline text
+source
+link
+timestamp
+
+The data is stored in:
+
+raw_news_data.csv
+raw_news_data.pkl
+
+The pipeline allows repeated runs and automatically combines new data while removing duplicates.
