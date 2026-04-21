@@ -1,49 +1,70 @@
 # webmining-final-project
-Web mining final project using API data collection, processing, and visualization.
+Project Title
+
+News Headlines Data Mining Project
+
+Overview
+
+This project collects and analyzes news headlines from two sources, Hacker News and The Guardian. The goal is to explore differences in topics, word usage, headline style, and sentiment between the two sources.
+
+Data Sources
+Hacker News (https://news.ycombinator.com/ )
+The Guardian (https://www.theguardian.com/ )
 
 
-
-Kind of data
-News headline text collected from online news websites. The data will include headline titles, source, and time collected.
-
-Questions
-What words appear most frequently in news headlines
-How headlines differ between news sources
-What topics appear most often in current news
-How headline patterns change over time
-
-URLs
-https://news.ycombinator.com
-https://www.theguardian.com/us
+Data Collection
 
 
+I used Python with requests and BeautifulSoup to scrape headlines, links, and timestamps from both sources. The data was collected over multiple days and stored in CSV and pickle files. Duplicate entries were removed using source, headline, and link.
 
-Part 1: Data Acquisition
+Data Processing
 
-Collected news headline data using web scraping from:
+The raw data was cleaned and prepared for analysis.
+Steps included:
 
-https://news.ycombinator.com
-https://www.theguardian.com/us
+Removing duplicates
+Converting timestamps into dates
+Counting words and characters in headlines
+Removing common stopwords
+Extracting most frequent words
+Grouping data by source and date
 
-The script collects:
+This made the data easier to analyze and visualize.
 
-headline text
-source
-link
-timestamp
+Analysis and Visualizations
 
-The data is stored in:
+I created multiple graphs to explore the data:
 
-raw_news_data.csv
-raw_news_data.pkl
+Top common words in headlines
+Top words by source
+Headlines over time
+Average headline length by source
+Proportion of headlines by source
+Sentiment analysis of headlines
 
-The pipeline allows repeated runs and automatically combines new data while removing duplicates.
+
+Key Findings
+Hacker News focuses more on technology topics
+The Guardian focuses more on politics and global events
+The Guardian has longer and more descriptive headlines
+Hacker News headlines are shorter and more direct
+Most of the dataset comes from Hacker News
+Sentiment across both sources is mostly neutral
 
 
-Part 2: Data Processing
+Tools Used
+Python
+Pandas
+Matplotlib
+NLTK
+BeautifulSoup
 
-In this part, I processed the raw news headline data to make it easier to analyze and visualize. I first loaded the collected dataset and ensured there were no duplicate entries based on source, headline, and link. Then, I cleaned the headline text by converting it to lowercase and removing punctuation. I also removed common stopwords using NLTK to focus on meaningful words for analysis.
 
-Next, I created additional variables such as word count and character count to compare headline structure across sources. I extracted the collection date from the timestamp to allow time-based analysis. I then generated tokenized versions of the headlines and calculated word frequencies overall and by source.
+How to Run
+Run Part 1 to collect data
+Run Part 2 to process data
+Run Part 3 to generate visualizations
 
-These processing steps make the data more usable by transforming raw text into structured information that can be analyzed and visualized, allowing for clearer comparisons and pattern identification in the final presentation.
+
+Author
+Yousra Tabite
